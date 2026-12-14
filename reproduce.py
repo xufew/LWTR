@@ -1,4 +1,4 @@
-"""Offline verification and replay of the five LWTR supplements."""
+"""Offline verification and replay of the six LWTR supplements."""
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -16,6 +16,7 @@ MANIFEST_SHA256 = {
     "prospective": "1a3923b36a332d12644f9cb30fac0dba6fa127a08d9a0f02bce1a2c1cb2f5b6b",
     "census": "cf4bce0cabe0b74817714406cfb5b94a6cf56d52ce51342049991d745fc7a46c",
     "population": "7aaa793187470631c62a28f229fb26f8ccaf66ef3d1409d17670434b9c461894",
+    "value": "8d3b4dc8b9608c1682ff2b1db29d33094e0016108bb74638b7bc55bcee27ba52",
     "facts": "9f0b1d3179547b1738a498a0209e5230f66ba91ba05c5ae57d1fba6d3126e3ef"
 }
 
@@ -49,13 +50,14 @@ def verify(folder, archive, checksum):
 def main():
     check(sys.version_info >= (3, 10), "Python 3.10 or newer is required")
     check(sys.argv[1:] in ([], ["--probes"]), "Usage: reproduce.py [--probes]")
-    check(sha256((ROOT / "SHA256SUMS").read_bytes()).hexdigest() == "a08386db854a225aeb5b9d06f8f9a904a564a21547f4cb5b1425f0289bfa4472",
+    check(sha256((ROOT / "SHA256SUMS").read_bytes()).hexdigest() == "f958b830fd5767488a10e0b8d46a8d948024fb6266075ad87c978d953176c93f",
           "Changed release checksums")
     sums = {path: h for h, path in (line.split() for line in (ROOT / "SHA256SUMS").read_text().splitlines())}
     for folder, name in (("benchmark", "LWTR-benchmark-v1.zip"), ("prospective", "LWTR-prospective-audit-v1.zip"),
                          ("census", "LWTR-rfc-census-v1.zip"),
                          ("population", "LWTR-rfc-population-v1.zip"),
-                         ("facts", "LWTR-executable-facts-v1.zip")):
+                         ("facts", "LWTR-executable-facts-v1.zip"),
+                         ("value", "LWTR-prospective-value-v1.zip")):
         archive = "packages/" + name
         verify(folder, archive, sums[archive])
     subprocess.run(PY + ["benchmark.py", "reproduce"], cwd=ROOT / "benchmark", check=True)
@@ -84,7 +86,9 @@ def main():
     for cmd in ('analyze.py', 'links.py', 'tests.py'):
         flags = ["--execute"] if cmd == "analyze.py" and "--probes" in sys.argv else []
         subprocess.run(PY + [cmd] + flags, cwd=ROOT / "facts", check=True)
-    print("All five offline replays and the shared scoring checks passed.")
+    for args in (["tests.py"], ["replay.py"], ["plan.py", "--benchmark"], ["posthoc.py"], ["stress.py"]):
+        subprocess.run(PY + args, cwd=ROOT / "value", check=True)
+    print("All six offline replays and the shared scoring checks passed.")
 
 
 if __name__ == "__main__":

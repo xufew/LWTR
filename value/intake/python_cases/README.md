@@ -1,0 +1,21 @@
+# Python API corrections
+
+On 2026-12-14 we collected 30 documentation corrections from 30 commits in 12 upstream repositories. The examples concern declared defaults and closely related fallback values. All are genuine changes to upstream claims. The short English claims and questions in `cases.jsonl` are our restatements. They do not reproduce the full original text. There are no injected errors or model outputs in this intake.
+
+## Sampling
+
+We searched GitHub commit messages within Python projects, using combinations of *default*, *docstring*, *docs*, *fix*, *wrong* and *correct*. We inspected candidate diffs and used a single claim per commit. The downloaded diff inventory in `screen.jsonl` has 70 unique commits. Of those, 30 were retained, five changed the behavior or example input, nine were set aside for clarification or formatting, and 26 were not pursued to full verification. The last group includes alternate candidates that might qualify. The inventory is a convenience sample from searches with varying result limits. It does not enumerate all upstream errors and cannot yield a prevalence estimate.
+
+We required an old and a revised claim about one scalar and a separate implementation fragment that resolves the claim on both revisions. We chose the claim before examining any generated revision. A change to an unrelated part of the code is permissible. When multiple fields qualified we chose a single one, generally the first simple discrepancy. The 12 project counts are Transformers and PyTorch (6 each), Astropy (4), NetworkX, Keras, scikit-image, Polars and Django (2 each), xarray, PyTorch Lightning, PyArrow and statsmodels (1 each). Distinct commits can share project conventions. Projects are a useful additional grouping for sensitivity checks.
+
+## Reference reconstruction
+
+Run `python3 -B verify.py` in this directory with Python 3.11 or later. It prints a JSON mapping of all case IDs to string-valued answers using only `evidence.jsonl`. The offline check uses pinned implementation fragments. It reads neither the problem set nor the revised documentation to infer a value. An upstream implementation and its documentation may share authors. This is a separate mechanical check of the API fact, with no claim of independent expert judgment or general semantic accuracy.
+
+Run `python3 -B verify.py --online` to fetch the two immutable revisions from raw.githubusercontent.com, verify SHA-256 hashes of each document and implementation file, check the cited claim line hashes, and repeat extraction by AST path or native operator schema. No upstream program is run or imported. For a manual check, open the commit URL in the problem set. The corresponding `evidence.jsonl` record gives the parent and fix revision, 1-based claim line in `doc_path`, 1-based witness lines in `code_path` and original expressions. File hashes cover unmodified bytes. Line hashes exclude the line terminator. Hashes of downloaded GitHub `.diff` responses record the retrieval, since rendered diff formatting can change independently of the source.
+
+The target is the literal declared value unless the question specifies a fallback. In py04 the code changes the notation of an equal floating-point constant. In py11 we report 1e-3 as 0.001. In py14 the fallback takes its value from a group accessor. In py17 the declared argument can be resolved differently at runtime. In py23 the result name depends on normalization. In py29 the previous documentation gave inconsistent values in the heading and the body. We use the corrected body statement. These questions concern the pinned versions only.
+
+## Attribution
+
+`licenses.jsonl` gives a versioned link and SHA-256 for each upstream root license file. We retain only brief code witnesses, with attribution through each revision and path. The historical Keras case py04 uses MIT and py03 uses Apache-2.0. PyTorch and PyArrow carry additional notices in their root files. The py22 source also names the Massachusetts Institute of Technology (2003–2009), Broad Institute (2009–2011), and Lee Kamentsky and specifies both BSD and GPL licensing. Consult the linked source and directory-specific notices before redistributing upstream files. No full repository, binary, credentials or service logs are included here.

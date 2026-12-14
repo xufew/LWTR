@@ -7,3 +7,4 @@ census/inputs/*.zip binary
 population/** -text
 facts/** -text
 SHA256SUMS -text
+value/** -text
