@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-14T06:37:58.534014+00:00",
+  "files": {
+    "timed.py": "0aede09f090952aabafc76f0cdb1f72f329c008135f16cbfc8534a97833895e2",
+    "PROTOCOL.md": "c6316c120e8656a2482b5fe0362b09f3b75cc8e9dbbea8b82b1d73529c516f1e",
+    "rfc47_pairs.csv": "b72d3a8ab20a0c04fadaa4071fca069bb78092bdf9b6d67ed3be523fff703213",
+    "blind/A.jsonl": "1d45911e38668516aaaccb7fe2c3acd4fb0a3e8fe685b8eaab7d91fd447e1aec",
+    "blind/B.jsonl": "89222334146b4fca027aef8a8b9aece4f2afd827a30d20b886d4ec1bebc3becf",
+    "blind/READING.md": "f0f45d1b3f5ad5ed8574213c0f4fd169c1ab4a9e9580982469bf95cb92147206",
+    "blind/SOURCE_NOTICES.md": "c3475a8f73af714c9bfe6de0c1581c659eb0e9be9f48cd2b258df685d8df669e",
+    "blind/all91_E0.jsonl": "8aff751794173bef9a281f1c97482e431afc8450dab3320a7085c072641d76f2"
+  }
+}

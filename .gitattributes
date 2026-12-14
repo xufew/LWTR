@@ -2,3 +2,5 @@ packages/*.zip binary
 benchmark/** -text
 prospective/** -text
 *.py -text
+census/** -text
+census/inputs/*.zip binary

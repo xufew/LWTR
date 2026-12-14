@@ -1,4 +1,4 @@
-"""Offline verification and replay of the two LWTR supplements."""
+"""Offline verification and replay of the three LWTR supplements."""
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -38,7 +38,8 @@ def verify(folder, archive, checksum):
 def main():
     check(sys.version_info >= (3, 10), "Python 3.10 or newer is required")
     sums = {path: h for h, path in (line.split() for line in (ROOT / "SHA256SUMS").read_text().splitlines())}
-    for folder, name in (("benchmark", "LWTR-benchmark-v1.zip"), ("prospective", "LWTR-prospective-audit-v1.zip")):
+    for folder, name in (("benchmark", "LWTR-benchmark-v1.zip"), ("prospective", "LWTR-prospective-audit-v1.zip"),
+                         ("census", "LWTR-rfc-census-v1.zip")):
         archive = "packages/" + name
         verify(folder, archive, sums[archive])
     subprocess.run(PY + ["benchmark.py", "reproduce"], cwd=ROOT / "benchmark", check=True)
@@ -59,7 +60,9 @@ def main():
                 for key in ("raw", "supported"):
                     check(results["bounds_pp"][key] == stored[editor]["bounds" if key == "raw" else key][method],
                           f"{editor}/{method}/{key} bounds differ")
-    print("Both offline replays and the shared scoring checks passed.")
+    for cmd in ("replay.py", "tests.py"):
+        subprocess.run(PY + [cmd], cwd=ROOT / "census", check=True)
+    print("All three offline replays and the shared scoring checks passed.")
 
 
 if __name__ == "__main__":

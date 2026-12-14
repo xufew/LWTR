@@ -1,0 +1,5 @@
+panel,editor,N,open_texts,lower_pp,upper_pp
+heldout,GLM,26,2,0.0,20.0
+heldout,Qwen,26,5,-33.33333333,0.0
+six_source,GLM,22,5,-16.66666667,25.0
+six_source,Qwen,20,0,8.33333333,8.33333333

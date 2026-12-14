@@ -1,0 +1,410 @@
+{
+  "RFC1542-E544": {
+    "extra": [
+      "Normally, BOOTP servers and relay agents attempt to deliver BOOTREPLY messages directly to a client using unicast delivery. The IP destination address (in the IP header) is set to the BOOTP 'yiaddr' address and the link-layer destination address is set to the BOOTP 'chaddr' address. Unfortunately, some client implementations are unable to receive such unicast IP datagrams until they know their own IP address (thus we have a \"chicken and egg\" issue). Often, however, they can receive broadcast IP datagrams (those with a valid IP broadcast address as the IP destination and the link-layer broadcast address as the link-layer destination).",
+      "This addition to the protocol is a workaround for old host implementations. Such implementations SHOULD be modified so that they may receive unicast BOOTREPLY messages, thus making use of this workaround unnecessary. In general, the use of this mechanism is discouraged."
+    ],
+    "indices": [
+      82,
+      86
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc1542.txt",
+    "source_sha256": "791f988d45474c915f8260efdc9676729f0b7264f3af79c5910f3be4a489fdb4",
+    "target_index": 83,
+    "excerpt_indices": [
+      83,
+      84
+    ]
+  },
+  "RFC2045-E2586": {
+    "extra": [
+      "(4) Two additional header fields that can be used to further describe the data in a body, the Content-ID and Content-Description header fields.",
+      "HISTORICAL NOTE: Several of the mechanisms described in this set of documents may seem somewhat strange or even baroque at first reading. It is important to note that compatibility with existing standards AND robustness across existing practice were two of the highest priorities of the working group that developed this set of documents. In particular, compatibility was always favored over elegance."
+    ],
+    "indices": [
+      25,
+      28
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc2045.txt",
+    "source_sha256": "9bb251635dd37fda97dcce6c08dea019432117a0f1e389051d2ecbf7b76350b0",
+    "target_index": 26,
+    "excerpt_indices": [
+      26,
+      27
+    ]
+  },
+  "RFC3066-E336": {
+    "extra": [
+      "\"After the publication of ISO/DIS 639-1 as an International Standard, no new 2-letter code shall be added to ISO 639-1 unless a 3-letter code is also added at the same time to ISO 639-2. In addition, no language with a 3-letter code available at the time of publication of ISO 639-1 which at that time had no 2-letter code shall be subsequently given a 2-letter code.\"",
+      "The relationship between the tag and the information it relates to is defined by the standard describing the context in which it appears. Accordingly, this section can only give possible examples of its usage."
+    ],
+    "indices": [
+      67,
+      71
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc3066.txt",
+    "source_sha256": "87e4dc0a85dde4e5161bb63384a69cd43cf5e52aceab46c3a9729c0b91778b24",
+    "target_index": 68,
+    "excerpt_indices": [
+      68,
+      70
+    ]
+  },
+  "RFC3393-E6981": {
+    "extra": [
+      "+ Errors in synchronization between source and destination clocks contribute to errors in both of the delay measurements required for calculating ipdv.",
+      "+ As far as accuracy and resolution are concerned, what is noted in the one-way-delay document [2] in section 3.7.1, applies also in this case, with the further consideration, about resolution, that in this case the uncertainty introduced is two times the one of a single delay measurement. Errors introduced by these effects are often larger than the ones introduced by the drift."
+    ],
+    "indices": [
+      107,
+      110
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc3393.txt",
+    "source_sha256": "bd9170bd9d9fe7fa6deda27198d90a067d300e4d755b0c2ab5c880016ec72f2c",
+    "target_index": 109,
+    "excerpt_indices": [
+      109,
+      112
+    ]
+  },
+  "RFC3530-E2613": {
+    "extra": [
+      "OPEN4_RESULT_CONFIRM indicates that the client MUST execute an OPEN_CONFIRM operation before using the open file. OPEN4_RESULT_LOCKTYPE_POSIX indicates the server's file locking behavior supports the complete set of Posix locking techniques. From this the client can choose to manage file locking state in a way to handle a mis-match of file locking management.",
+      "If the underlying filesystem at the server is only accessible in a read-only mode and the OPEN request has specified ACCESS_WRITE or ACCESS_BOTH, the server will return NFS4ERR_ROFS to indicate a read- only filesystem."
+    ],
+    "indices": [
+      1554,
+      1557
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc3530.txt",
+    "source_sha256": "27533b3f13a8cc855290fc75ed8f6ba88df8f50b6525ece3af74c75e7ac942a7",
+    "target_index": 1556,
+    "excerpt_indices": [
+      1555,
+      1556
+    ]
+  },
+  "RFC3777-E4179": {
+    "extra": [
+      "When the prior year's nominating committee is filling a mid-term vacancy during the period of time that the terms overlap, the nominating committees operate independently. However, some coordination is needed between them. Since the prior year's Chair is a non-voting advisor to the current nominating committee the coordination is expected to be straightforward.",
+      "Any committee member may propose the addition of a liaison from other unrepresented organizations to participate in some or all of the deliberations of the committee. The addition must be approved by the committee according to its established voting mechanism. Liaisons participate as representatives of their respective organizations."
+    ],
+    "indices": [
+      110,
+      113
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc3777.txt",
+    "source_sha256": "c07d8e0a99a0002a41c78d2f469a1ae8a26e5ca7a837a7ec418390823546056f",
+    "target_index": 111,
+    "excerpt_indices": [
+      111,
+      112
+    ]
+  },
+  "RFC3977-E1524": {
+    "extra": [
+      "The article is returned as a multi-line data block following the 220 response code.",
+      "Example of a successful retrieval of an article (explicitly not using an article number):"
+    ],
+    "indices": [
+      462,
+      465
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc3977.txt",
+    "source_sha256": "e9bafe47d8c9b1136f11546162599ee67c233f33955c2972b57a91ecaff1f5f5",
+    "target_index": 463,
+    "excerpt_indices": [
+      461,
+      463
+    ]
+  },
+  "RFC3981-E199": {
+    "extra": [
+      "For example, the type of data for domain information could be given the application service label of \"DREG1\". Given this, the service field of an S-NAPTR compliant NAPTR record could read",
+      "IRIS has been designed as a directory service for public-facing registries of Internet resources. The basic premise is this:"
+    ],
+    "indices": [
+      371,
+      377
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc3981.txt",
+    "source_sha256": "9b69e3510c3b0d995b80aafc5dd521c1062f234cf064505aaf74a4a36bb26db4",
+    "target_index": 373,
+    "excerpt_indices": [
+      373,
+      375
+    ]
+  },
+  "RFC4028-E632": {
+    "extra": [
+      "If the UAS wishes to accept the request, it copies the value of the Session-Expires header field from the request into the 2xx response.",
+      "The UAS MUST set the value of the refresher parameter in the Session-Expires header field in the 2xx response. This value specifies who will perform refreshes for the dialog. The value is based on the value of this parameter in the request, and on whether the UAC supports the session timer extension. The UAC supports the extension if the 'timer' option tag was present in a Supported header field in the request. Table 2 defines how the value in the response is set. A value of 'none' in the 2nd column means that there was no refresher parameter in the request. A value of 'NA' in the third column means that this particular combination shouldn't happen, as it is disallowed by the protocol."
+    ],
+    "indices": [
+      111,
+      114
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc4028.txt",
+    "source_sha256": "41b18cee9a72eb12281f4984f1a59356425d811008951f6d593c5feb6a46d72d",
+    "target_index": 113,
+    "excerpt_indices": [
+      112,
+      113
+    ]
+  },
+  "RFC4294-E139": {
+    "extra": [
+      "Those nodes are RECOMMENDED to support DNS security extensions [RFC-4033], [RFC-4034], and [RFC-4035].",
+      "5.2. Dynamic Host Configuration Protocol for IPv6 (DHCPv6) - RFC 3315"
+    ],
+    "indices": [
+      111,
+      113
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc4294.txt",
+    "source_sha256": "6372f6d3a0973d41c12618cfc145785aaa374804005ae29b71e5223c7db440d2",
+    "target_index": 112,
+    "excerpt_indices": [
+      112,
+      115
+    ]
+  },
+  "RFC4326-E726": {
+    "extra": [
+      "All multi-byte values in ULE (including the Length/End Indicator (4.2,4.3), Type (4.4), Destination Address (4.5), and Extension Headers (5)) are transmitted in network byte order (most significant byte first). The most significant bit of each byte is placed in the left-most position of the 8-bit field. Appendix A provides informative examples of usage.",
+      "A 15-bit value that indicates the length, in bytes, of the SNDU counted from the byte following the Type field of the SNDU base header (figure 9) up to and including the CRC. This Length includes the size of any extension headers that may be present (section 5). Note the special case described in section 4.3."
+    ],
+    "indices": [
+      76,
+      81
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc4326.txt",
+    "source_sha256": "6ae512cd7a87d457b4816ebd48e82a456d579a0203863367adecef3a2e499747",
+    "target_index": 78,
+    "excerpt_indices": [
+      78,
+      79
+    ]
+  },
+  "RFC4647-E8838": {
+    "extra": [
+      "An extended language range can be represented by the following ABNF:",
+      "A \"language priority list\" is a prioritized or weighted list of language ranges. One well-known example of such a list is the \"Accept-Language\" header defined in RFC 2616 [RFC2616] (see Section 14.4) and RFC 3282 [RFC3282]."
+    ],
+    "indices": [
+      28,
+      33
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc4647.txt",
+    "source_sha256": "999e4e23ca5b8925ac5f154855af0f2948a5d26d14853249c9fc857e469ecb49",
+    "target_index": 30,
+    "excerpt_indices": [
+      30,
+      32
+    ]
+  },
+  "RFC4872-E930": {
+    "extra": [
+      "Class-Num = 38 (of the form 0bbbbbbb), C-Type = 1",
+      "To signal a secondary protecting LSP, the Path message MAY include one or multiple PRIMARY_PATH_ROUTE objects, where each object is meaningful. The latter is useful when a given secondary protecting LSP must be link/node/SRLG disjoint from more than one primary LSP (i.e., is protecting more than one primary LSP)."
+    ],
+    "indices": [
+      298,
+      301
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc4872.txt",
+    "source_sha256": "f8373d4afd536fe6c334eb640938244e181994dd3968db24750434b7611eaaac",
+    "target_index": 300,
+    "excerpt_indices": [
+      300,
+      303
+    ]
+  },
+  "RFC5023-E1304": {
+    "extra": [
+      "1. The client POSTs a representation of the Member to the URI of the Collection.",
+      "1. The client sends a GET request to the URI of a Member Resource to retrieve its representation."
+    ],
+    "indices": [
+      78,
+      84
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc5023.txt",
+    "source_sha256": "3765e3515b49478fec8fff051a02fddc7ea443a98d7fe9540434edcb601d0338",
+    "target_index": 79,
+    "excerpt_indices": [
+      79,
+      81
+    ]
+  },
+  "RFC5385-E3781": {
+    "extra": [
+      "Printing to an ASCII text file is currently known to work only on Windows-XP and Windows-Vista PCs; appropriate ASCII-output drivers for MacOS or Unix boxes running OpenOffice are not currently known.",
+      "The printed output needs to be run through a post-processor to generate valid Internet-Draft or RFC formatted text. Run the .prn file through the post-processing as described in Appendix B. This performs the following operations:"
+    ],
+    "indices": [
+      71,
+      74
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc5385.txt",
+    "source_sha256": "76337fe2c087c849d1873d1edee9434577e6388203b1c764b9673cbd59844b06",
+    "target_index": 73,
+    "excerpt_indices": [
+      72,
+      73
+    ]
+  },
+  "RFC5465-E3824": {
+    "extra": [
+      "Example lines prefaced by \"C:\" are sent by the client and ones prefaced by \"S:\", by the server. \"[...]\" means elision.",
+      "Arguments: \"SET\" Optional STATUS indicator Mailboxes to be watched Events about which to notify the client"
+    ],
+    "indices": [
+      23,
+      28
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc5465.txt",
+    "source_sha256": "8b5234a0791b69bb2ca0eca02644adc10d6c5199cb9e5934e6ddf6f5a64c8e76",
+    "target_index": 25,
+    "excerpt_indices": [
+      25,
+      26
+    ]
+  },
+  "RFC5491-E1888": {
+    "extra": [
+      "The term \"source\" is used to refer to the LIS, node, or device from which a Recipient (Target or Third-Party) obtains location information.",
+      "All of these potential sources and storage places for location lead to confusion for the generators, conveyors, and consumers of location information. Practical experience within the United States National Emergency Number Association (NENA) in trying to solve these ambiguities led to a set of conventions being adopted. These rules do not have any particular order, but should be followed by creators and consumers of location information contained in a PIDF-LO to ensure that a consistent interpretation of the data can be achieved."
+    ],
+    "indices": [
+      21,
+      27
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc5491.txt",
+    "source_sha256": "877213d85126d61b59298174742f04f778d1a7df6b3fe96cedadebee1d5ed557",
+    "target_index": 23,
+    "excerpt_indices": [
+      23,
+      24
+    ]
+  },
+  "RFC5595-E3816": {
+    "extra": [
+      "Use of port numbers in IPsec selectors and firewalls may assume that the numbers correspond to Well Known services. It is useful to note that there is no such requirement; any service may run on any port, subject to mutual agreement between the endpoint hosts. Use of the Service Code may interfere with this assumption both within IPsec and within other firewall systems, but it does not add a new vulnerability. New implementations of IPsec and firewall systems may interpret the Service Code when implementing policy rules, but should not rely on either port numbers or Service Codes to indicate a specific service.",
+      "This work has been supported by the EC IST SatSix Project. Significant contributions to this document resulted from discussion with Joe Touch, and this is gratefully acknowledged. The author also thanks Ian McDonald, Fernando Gont, Eddie Kohler, and the DCCP WG for helpful comments on this topic, and Gerrit Renker for his help in determining DCCP behavior and review of this document. Mark Handley provided significant input to the text on the definition of Service Codes and their usage. He also contributed much of the material that has formed the historical background section."
+    ],
+    "indices": [
+      140,
+      145
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc5595.txt",
+    "source_sha256": "d9be7d57af48aeb4befcb1202505ff4db7dfdcf2c9ca22641be186d154be8daa",
+    "target_index": 142,
+    "excerpt_indices": [
+      142,
+      143
+    ]
+  },
+  "RFC5651-E3843": {
+    "extra": [
+      "The presence of Header Extensions can be inferred by the LCT header length (HDR_LEN). If HDR_LEN is larger than the length of the standard header, then the remaining header space is taken by Header Extension fields.",
+      "The explanation of each sub-field is the following:"
+    ],
+    "indices": [
+      136,
+      142
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc5651.txt",
+    "source_sha256": "884727c908d25cc6c22b56cefe138f1a556adc70634f4a573e1c03a748168ab1",
+    "target_index": 138,
+    "excerpt_indices": [
+      137,
+      138
+    ]
+  },
+  "RFC6374-E4000": {
+    "extra": [
+      "The Type space is divided into Mandatory and Optional subspaces:",
+      "Optional 128 Padding - do not copy in response 129 Destination Address 130 Source Address 131-254 Unallocated 255 Experimental use"
+    ],
+    "indices": [
+      268,
+      273
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc6374.txt",
+    "source_sha256": "843d347c6c020e2bef3111e4b19d8be06236f79feeb2dbf8704cc3ee4a3aff62",
+    "target_index": 270,
+    "excerpt_indices": [
+      267,
+      270
+    ]
+  },
+  "RFC6428-E3629": {
+    "extra": [
+      "The fields for the MPLS-TP PW End Point MEP-ID are as defined in [9]. The format of the TLV is:",
+      "When the CC and proactive CV functionality are disabled on an ME, the BFD session transitions to the ADMIN DOWN state, and the BFD session ends."
+    ],
+    "indices": [
+      107,
+      113
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc6428.txt",
+    "source_sha256": "434d9ab2df5169740cb717e40a802280d2daed6cdcaa33630273344cd80945b4",
+    "target_index": 110,
+    "excerpt_indices": [
+      110,
+      112
+    ]
+  },
+  "RFC6756-E3603": {
+    "extra": [
+      "Recommendation ITU-T A.5 [6] describes the process for including references to documents of other organizations in ITU-T Recommendations. Recommendation ITU-T A.5 also addresses the situation where a study group or working party decides to incorporate the text of another organization into the text of a Recommendation, rather than referencing it. Information specific to referencing IETF RFCs is found at http://itu.int/ITU-T/go/ref-ietf-isoc.",
+      "Objectives, methods, and procedures for the creation and operation of ITU-T focus groups are defined in Recommendation ITU-T A.7 [17]. Focus groups are frequently created in new work areas where there is a need for deliverables to be produced on a specific topic within a short timeframe. IETF participants who are not members or associates of ITU-T may participate fully in the work of ITU-T focus groups if they are from a country that is a member of ITU-T."
+    ],
+    "indices": [
+      72,
+      76
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc6756.txt",
+    "source_sha256": "144ae962294b9aadfbcb3c4602f61ae2379ec352fd4d6498fc755839e0e325a9",
+    "target_index": 73,
+    "excerpt_indices": [
+      73,
+      75
+    ]
+  },
+  "RFC8276-E7050": {
+    "extra": [
+      "There is no current specification of how xattrs could be mapped to any existing file attributes defined in the NFSv4 protocol [RFC5661] [RFC7530] [RFC7862]. As a result, most NFSv4 client implementations ignore application-specified xattrs. This state of affairs results in data loss if one copies, over the NFSv4 protocol, a file with xattrs from one file system to another that also supports xattrs.",
+      "The key words \"MUST\", \"MUST NOT\", \"REQUIRED\", \"SHALL\", \"SHALL NOT\", \"SHOULD\", \"SHOULD NOT\", \"RECOMMENDED\", \"NOT RECOMMENDED\", \"MAY\", and \"OPTIONAL\" in this document are to be interpreted as described in BCP 14 [RFC2119] [RFC8174] when, and only when, they appear in all capitals, as shown here."
+    ],
+    "indices": [
+      17,
+      21
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc8276.txt",
+    "source_sha256": "3a138e1bd4b75aa18d06b21ba8f5358fb190f55453d6a73a2e5097fb364cdea2",
+    "target_index": 19,
+    "excerpt_indices": [
+      18,
+      19
+    ]
+  },
+  "RFC9350-E7406": {
+    "extra": [
+      "Priority: value between 0 and 255 inclusive that specifies the priority of the advertisement. Numerically greater values are preferred. Usage of the priority is described in Section 5.3.",
+      "An IS-IS L1/L2 router MAY be configured to regenerate the winning FAD from level 2, without any modification to it, to the level 1 area. The regeneration of the FAD sub-TLV from level 2 to level 1 is determined by the L1/L2 router, not by the originator of the FAD advertisement in level 2. In such a case, the regenerated FAD sub- TLV will be advertised in the level 1 Router Capability TLV originated by the L1/L2 router."
+    ],
+    "indices": [
+      52,
+      56
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc9350.txt",
+    "source_sha256": "f099aea47ae3662ed729208e5d58567925c25e35fe5a03772bac940970182392",
+    "target_index": 54,
+    "excerpt_indices": [
+      54,
+      55
+    ]
+  }
+}
