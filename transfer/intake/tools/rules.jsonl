@@ -1,0 +1,71 @@
+{"id": "cli_alacritty_vi", "pattern": "\"f\",\\s+ModifiersState::SHIFT.*?ViAction::(\\w+)", "operation": "identity", "requires": []}
+{"id": "cli_alacritty_columns", "pattern": "struct Dimensions \\{.*?pub (\\w+): usize", "operation": "identity", "requires": []}
+{"id": "cli_alacritty_tab", "pattern": "\"([^\"]+)\",\\s+ModifiersState::SUPER;\\s+Action::SelectLastTab", "operation": "identity", "requires": []}
+{"id": "cli_alacritty_decor", "pattern": "with_theme\\(config.window\\.(\\w+)\\)", "operation": "identity", "requires": []}
+{"id": "cli_clap_bool", "pattern": "crate::(\\w+)::value_validation", "operation": "lower", "requires": ["str_to_bool(value).ok_or_else"]}
+{"id": "cli_clap_max", "pattern": "pub fn (\\w+)\\(mut self, qty: impl IntoResettable<ValueRange>", "operation": "identity", "requires": []}
+{"id": "cli_clap_count_type", "pattern": "type CountType = (\\w+)", "operation": "identity", "requires": ["Self::Count => Some(AnyValueId::of::<CountType>())"]}
+{"id": "cli_clap_convert", "pattern": "FromString: From<([^>]+)>", "operation": "identity", "requires": []}
+{"id": "cli_clap_repeat", "pattern": "ArgAction::(\\w+) =>", "operation": "identity", "requires": ["existing_value.saturating_add(1)"]}
+{"id": "cli_clap_styles", "pattern": "([\\w-]+) = \\[\"clap_builder/", "operation": "identity", "requires": []}
+{"id": "cli_clap_template", "pattern": "\"(\\w+)\" => \\{\\s*self.none\\(TAB\\)", "operation": "identity", "requires": []}
+{"id": "cli_docker_config", "pattern": "Use:\\s+\"(\\w+)\",", "operation": "identity", "requires": ["newConfigListCommand(dockerCLI)", "apiClient.ConfigList("]}
+{"id": "cli_docker_host", "pattern": "os\\.Getenv\\(([\\w.]+)\\)", "operation": "identity", "requires": ["EnvOverrideHost = \"DOCKER_HOST\""]}
+{"id": "cli_docker_port", "pattern": "portOptPublishedPort = \"(\\w+)\"", "operation": "identity", "requires": ["case portOptPublishedPort:", "pConfig.PublishedPort ="]}
+{"id": "cli_docker_id", "pattern": "make\\(\\[\\]byte, (\\d+)\\)", "operation": "hexlen", "requires": ["hex.EncodeToString(b)", "false, containerID, ctx.ID"]}
+{"id": "cli_docker_created", "pattern": "return time\\.Unix\\(c\\.c\\.Created, 0\\)\\.(\\w+)\\(\\)", "operation": "raw_timestamp", "requires": []}
+{"id": "cli_dust_filecount", "pattern": "by_filecount && !is_file\\s*\\{\\s*(\\d+)", "operation": "identity", "requires": []}
+{"id": "cli_eza_execute", "pattern": "pub (\\w+):\\s+Option<StyleOverride>,\\s+// ux", "operation": "identity", "requires": []}
+{"id": "cli_eza_status", "pattern": "GIT_REPOS_NO_STAT:.*?long: \"([^\"]+)\"", "operation": "long", "requires": []}
+{"id": "cli_eza_colour", "pattern": "COLOUR:.*?long: \"(\\w+)\"", "operation": "long", "requires": []}
+{"id": "cli_fish_reverse", "pattern": "wopt\\(L!\\(\"reverse\"\\), ArgType::OptionalArgument, '(.)'", "operation": "short", "requires": []}
+{"id": "cli_fish_export", "pattern": "wopt\\(L!\\(\"(\\w+)\"\\), NoArgument, 'x'", "operation": "long", "requires": []}
+{"id": "cli_fish_short", "pattern": "if not set -q _flag_short.*?return (\\d+)", "operation": "missing_error", "requires": ["s/short="]}
+{"id": "cli_fish_math", "pattern": "let mut ret = sprintf!\\(\"([^\"]+)\", opts.scale, v\\)", "operation": "fixed", "requires": []}
+{"id": "cli_fish_while", "pattern": "first_cond_check \\? (\\w+) :", "operation": "exit_success", "requires": ["bool first_cond_check = true", "proc_set_last_status(cond_saved_status)"]}
+{"id": "cli_fish_slash", "pattern": "if leading_slashes > 0 \\{ (\\d+) \\}", "operation": "identity", "requires": ["normalize_path(path, false)", "if allow_leading_double_slashes && leading_slashes == 2", "result.insert(0, sep)"]}
+{"id": "cli_fzf_border", "pattern": "case \"--footer-border\":.*?opts\\.(\\w+)BorderShape, err = parseBorder", "operation": "is_header", "requires": []}
+{"id": "cli_fzf_tmux", "pattern": "opts\\.(\\w+) = size1", "operation": "identity", "requires": ["size1, err = parseSize(tokens[1]", "if len(tokens) == 3"]}
+{"id": "cli_fzf_interrupt", "pattern": "exitInterrupt = (\\d+)", "operation": "identity", "requires": ["exit(exitInterrupt)"]}
+{"id": "cli_fzf_sink", "pattern": "call a:dict\\['([^']+)'\\]\\(lines\\)", "operation": "identity", "requires": []}
+{"id": "cli_gh_rulesets", "pattern": "BoolVarP\\(&opts.IncludeParents, \"(\\w+)\", \"\\w\", (true|false),", "operation": "negate_flag", "requires": ["opts.IncludeParents)"]}
+{"id": "cli_gh_package", "pattern": "package (\\w+)", "operation": "identity", "requires": ["const flagName = \"attach\"", "StringArray(flagName"]}
+{"id": "cli_gh_slice", "pattern": "func \\(r \\*CopilotReplacer\\) (\\w+)\\(handles \\[\\]string\\) \\[\\]string", "operation": "identity", "requires": []}
+{"id": "cli_gh_issue", "pattern": "cobra\\.ExactArgs\\((\\d+)\\)", "operation": "identity", "requires": []}
+{"id": "cli_helm_color", "pattern": "\\}\\s*return \"(\\w+)\"\\s*\\}$", "operation": "identity", "requires": []}
+{"id": "cli_helm_toml", "pattern": "if err != nil \\{\\s*return ([^\\n]+)", "operation": "empty", "requires": []}
+{"id": "cli_helm_deployed", "pattern": "return nil, driver\\.(\\w+)\\(name\\)", "operation": "identity", "requires": []}
+{"id": "cli_helm_driver", "pattern": "case \"(\\w+)\":\\s*d, err := driver.NewSQL", "operation": "identity", "requires": []}
+{"id": "cli_helm_tiller", "pattern": "Name:\\s+\"([\\w-]+)\"", "operation": "identity", "requires": []}
+{"id": "cli_helm_bytes", "pattern": "func \\(f Files\\) (\\w+)\\(name string\\) \\[\\]byte", "operation": "identity", "requires": []}
+{"id": "cli_hugo_archetype", "pattern": "SetDefault\\(\"archetypeDir\", \"(\\w+)\"\\)", "operation": "identity", "requires": []}
+{"id": "cli_hugo_anchors", "pattern": "\"plainIDAnchors\":\\s+(\\w+)", "operation": "identity", "requires": []}
+{"id": "cli_hugo_lines", "pattern": "case nil:\\s*lineNos = (\\w+)", "operation": "identity", "requires": []}
+{"id": "cli_lsd_permission", "pattern": "\"(\\w+)\" => Self::Disable", "operation": "identity", "requires": []}
+{"id": "cli_lsd_themes", "pattern": "Path::new\\(\"(\\w+)\"\\)\\.join\\(file\\)", "operation": "identity", "requires": []}
+{"id": "cli_lsd_context", "pattern": "(\\w+): Color::Cyan", "operation": "identity", "requires": ["colors.colorize(context, &Elem::Context)", "Elem::Context => theme.permission.context", "self.selinux_context.clone()"]}
+{"id": "cli_lsd_color", "pattern": "use (\\w+)::style::Color", "operation": "identity", "requires": []}
+{"id": "cli_lsd_separator", "pattern": "IconSeparator\\(\"( +)\"\\.to_string", "operation": "length", "requires": []}
+{"id": "cli_lsd_hyperlink", "pattern": "Block::(\\w+) => .*?flags\\.hyperlink", "operation": "identity", "requires": []}
+{"id": "cli_podman_create", "pattern": "utils.WriteResponse\\(w, http.Status(\\w+), handlers.IDResponse", "operation": "http", "requires": []}
+{"id": "cli_neovim_fuzzy", "pattern": "FUZZY_MATCH_MAX_LEN = (\\d+)", "operation": "identity", "requires": ["i < MATCH_MAX_LEN", "#define MATCH_MAX_LEN FUZZY_MATCH_MAX_LEN", "match->lower_needle[i++]"]}
+{"id": "cli_procs_numeric", "pattern": "(?m)^numeric_search = true$", "operation": "count", "requires": []}
+{"id": "cli_helm_wait", "pattern": "newWaitValue\\(kube\\.(?P<x>\\w+),.*?(?P=x) WaitStrategy = \"(\\w+)\"", "operation": "second", "requires": ["*ws = defaultValue"]}
+{"id": "cli_helm_values", "pattern": "f\\.name == \"([^\"]+)\" .*?c\\.Values", "operation": "identity", "requires": []}
+{"id": "cli_kubernetes_mount", "pattern": "case mountMode == nil:.*?return runtimeapi\\.(?P<mode>\\w+),.*?case \\*mountMode == v1\\.(\\w+):\\s*return runtimeapi\\.(?P=mode),", "operation": "second", "requires": []}
+{"id": "cli_traefik_sanitize", "pattern": "c\\.SanitizePath = ptr\\.To\\((\\w+)\\)", "operation": "identity", "requires": []}
+{"id": "cli_traefik_idle", "pattern": "MaxIdleConnsPerHost (int) ", "operation": "gozero", "requires": ["MaxIdleConnsPerHost: serversTransport.Spec.MaxIdleConnsPerHost"]}
+{"id": "cli_loki_retention", "pattern": "RetentionPeriod\\.Set\\(\"([^\"]+)\"\\)", "operation": "identity", "requires": []}
+{"id": "cli_buildah_policy", "pattern": "(\\w+) MatchType = \"(\\w+)\".*?if matchType == \"\" \\{\\s*matchType = \\1", "operation": "second", "requires": []}
+{"id": "cli_restic_tags", "pattern": "ChangedSnapshots int\\s+`json:\"(\\w+)\"", "operation": "identity", "requires": []}
+{"id": "cli_restic_error", "pattern": "Message\\s+string `json:\"(\\w+)\"", "operation": "identity", "requires": []}
+{"id": "cli_restic_azure", "pattern": "Connections: (\\d+)", "operation": "identity", "requires": []}
+{"id": "cli_sd_delete", "pattern": "pub (?:find|replace_with): String,", "operation": "count", "requires": []}
+{"id": "cli_starship_memory", "pattern": "symbol: \"🐏( *)\"", "operation": "length", "requires": []}
+{"id": "cli_starship_custom", "pattern": "description: \"([^\"]+)\"", "operation": "identity", "requires": []}
+{"id": "cli_starship_erlang", "pattern": "detect_files: .*?\"(\\w+\\.mk)\"", "operation": "identity", "requires": []}
+{"id": "cli_starship_direnv", "pattern": "style: \"bold ([\\w-]+)\"", "operation": "identity", "requires": []}
+{"id": "cli_starship_gleam", "pattern": "Default for (\\w+)Config.*?symbol: \"⭐ \"", "operation": "identity", "requires": []}
+{"id": "cli_starship_hash", "pattern": "\\$style", "operation": "count", "requires": []}
+{"id": "cli_starship_package", "pattern": "format: \"(\\w+) ", "operation": "identity", "requires": []}
+{"id": "cli_starship_symbol", "pattern": "(\\w+): SegmentConfig::new\\(\"🐏 \"\\)", "operation": "identity", "requires": []}

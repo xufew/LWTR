@@ -1,0 +1,8 @@
+# Additional checks after the development study
+
+We found one incorrect acceptance in the 360 wrong-answer controls. Both extractors reproduced the same prefix of an escaped punctuation sequence. The original rules remain primary. Before generating the transfer edits we added two sensitivity checks.
+
+- In the boundary check, withhold an agreed value if it conflicts with the literal question binding, or if every matching span lies inside a longer double-quoted or backticked value. A complete inner quoted string qualifies even when wrapped in code delimiters. The rule can introduce additional abstentions. It never converts an abstention into a decision. Keep the allocation fixed. This change was designed on the development error. Only its transfer results test it on new material.
+- At 20%, hold all selection probabilities fixed and reopen settled agreement grades. Compute the contribution of a particular record to the mean difference in width removed across editors, combining any shared text of the same correction. Subtract the largest positive contributions first for the lower endpoint and the most negative ones first for the upper endpoint. This gives the exact range when up to k previously settled records are reopened. Count the minimum that could erase a positive gain. This calculation tests reliance on coverage. Switching from a pass to a fail with no change in coverage can alter a ranking but leaves the width gain unchanged.
+
+These analyses condition on the existing evidence and do not replace any earlier estimate. The development outputs in this folder include these checks. The edit receipt will bind both programs and this note.
