@@ -1,0 +1,68 @@
+{
+  "SW-GIT-DIFF-ADDED": {
+    "local": "licenses/5b2198d1645f.txt",
+    "original": "semantic_transfer_v1/sources/group_a/licenses/Git-COPYING.txt",
+    "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e",
+    "url": "https://github.com/git/git/blob/d843e319f88f85323ec9865529170181d04b7361/COPYING"
+  },
+  "SW-MPL-LEGEND-HANDLES": {
+    "local": "licenses/5a1a81ea3017.txt",
+    "original": "permission_verifier_v3/intake/groups/matplotlib/LICENSE.txt",
+    "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc",
+    "url": "https://github.com/matplotlib/matplotlib/blob/80c097c42b61cae5964982e73d1ff03667ea90f9/LICENSE/LICENSE"
+  },
+  "SW-MPL-PROJECTION": {
+    "local": "licenses/5a1a81ea3017.txt",
+    "original": "permission_verifier_v4/intake/licenses/MPL-PROJECTION.txt",
+    "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc",
+    "url": "https://raw.githubusercontent.com/matplotlib/matplotlib/ebac44a3a0bf39d2919e90a522e2b0abe21029ac/LICENSE/LICENSE"
+  },
+  "SW-NODE-HTTP-SETHEADERS": {
+    "local": "licenses/33b734d60042.txt",
+    "original": "semantic_transfer_v1/sources/group_a/licenses/n3-Node.txt",
+    "sha256": "33b734d60042d0fe0c92dd1fc1e874193a1c899ec3e276a2eb935d2d0bf5b710",
+    "url": "https://github.com/nodejs/node/blob/acd698a5c83d73901d4da47ba9cd04f930b8ef50/LICENSE"
+  },
+  "SW-PD-INFER-BOOL": {
+    "local": "licenses/07490b1699ca.txt",
+    "original": "permission_verifier_v3/intake/groups/scientific_python/licenses/PD-INFER-BOOL.txt",
+    "sha256": "07490b1699caa6c8a0df8ba43095c37b86a514d3de3b5ee53071de503dcb107e",
+    "url": "https://github.com/pandas-dev/pandas/blob/53d1622eebb8fc46e90f131a559d32f42babd858/LICENSE"
+  },
+  "SW-PD-ROLLING-RAW": {
+    "local": "licenses/989582be44f5.txt",
+    "original": "permission_verifier_v3/intake/groups/scientific_python/licenses/PD-ROLLING-RAW.txt",
+    "sha256": "989582be44f5d226df5d9bf8fe394a2333804c36ba96107aa2bde92d00b3ee9f",
+    "url": "https://github.com/pandas-dev/pandas/blob/f97915fbf67c4be09a82a196c5e5f81c661734f4/LICENSE"
+  },
+  "SW-PD-STR-REGEX": {
+    "local": "licenses/533eb6d0b98e.txt",
+    "original": "permission_verifier_v3/intake/groups/scientific_python/licenses/PD-STR-REGEX.txt",
+    "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26",
+    "url": "https://github.com/pandas-dev/pandas/blob/aa98ed218d40fd5b23274c4e374bf927f4c74bbe/LICENSE"
+  },
+  "SW-PY-ROW": {
+    "local": "licenses/3b2f81fe21d1.txt",
+    "original": "permission_verifier_v3/intake/groups/cpython/LICENSE.txt",
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "url": "https://github.com/python/cpython/blob/092135ebc81cb18fe441b5ce2472401b7e0a9048/LICENSE"
+  },
+  "SW-PY-SITE-USER": {
+    "local": "licenses/1dceef1677a3.txt",
+    "original": "permission_verifier_v4/intake/licenses/PY-SITE-USER.txt",
+    "sha256": "1dceef1677a39befa8bf0285ab2db441ba117520bb2de839547ace006a17750d",
+    "url": "https://raw.githubusercontent.com/python/cpython/35f041dd0171f575fc3adce1709b31fdf45a5ff6/LICENSE"
+  },
+  "SW-PY-SLICE": {
+    "local": "licenses/3b2f81fe21d1.txt",
+    "original": "permission_verifier_v3/intake/groups/cpython/LICENSE.txt",
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "url": "https://github.com/python/cpython/blob/9bf350b0662fcf1a8b43b9293e6c8ecf3c711561/LICENSE"
+  },
+  "SW-SP-SPENCE-LOWER": {
+    "local": "licenses/0615c3b55343.txt",
+    "original": "permission_verifier_v3/intake/groups/scientific_python/licenses/SP-SPENCE-LOWER.txt",
+    "sha256": "0615c3b553439d39155885fedd7078a923974e84330f8d5d7660074e7c8826a3",
+    "url": "https://github.com/scipy/scipy/blob/c6e3dc93f80548f3f722e4994b5d7c83ec26b645/LICENSE.txt"
+  }
+}

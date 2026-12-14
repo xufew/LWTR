@@ -1,0 +1,4 @@
+packages/*.zip binary
+benchmark/** -text
+prospective/** -text
+*.py -text

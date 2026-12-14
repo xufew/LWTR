@@ -1,0 +1,20 @@
+{
+  "all_assigned_sha256": "975b29a2f18508e52d687988139a3e2cf8442a04a8864ad7436bd0f352532ba8",
+  "counts": {
+    "heldout_texts": 52,
+    "six_source_texts": 42
+  },
+  "records_sha256": "7791e64ea81d2827a945aa2eb3eb00d295750b9e2d2d72036a2b53cb0b663d85",
+  "rule": "Both targets rewritten. Recover only missing slots. Keep first valid joint grades.",
+  "source_sha256": {
+    "heldout_judge_recovery_v1/SCORES.json": "60cb4e7b98c9ae22adfa0c6c1f29111397d00428040ef69b18525fff7d71ea89",
+    "heldout_judge_recovery_v1/final_replay/FREEZE.json": "53d59b1f6bcf278d73234a9488f8973265db64a6baf35198945d023770c17edd",
+    "heldout_judge_recovery_v1/final_replay/SCORE.json": "6d039d7915428be2e86dc79ec74044b0d890f9dd924e914aeaa74e516da73dac",
+    "rewrite_semantic_audit_v1/REFERENCE.json": "18e071898a71ecaedf2c046a4340664f57b3a2ed2650a3417cab238df772f2da",
+    "rewrite_semantic_audit_v1/assignment_key.json": "430c921a578c449356a8749f7f7c815b6d8e4492baf259df3885bb828b038587",
+    "rewrite_semantic_audit_v1/baselines/RESULTS.json": "637862a9c06a4ee58819f8fabdf6aa802b24b4ef079e3981a82a19ab391fe93d",
+    "rewrite_semantic_audit_v1/recovery/scores.json": "c65df215a19f55d5af6e5df515867610353e1a1862d1c9d44fd2c9fac9cb7ee3",
+    "semantic_transfer_v1/RESULTS.json": "a283cbcb5a084956f5f1ab376320f0f3bb39d3321b9831b5e070969fdcba757b",
+    "semantic_transfer_v1/judges/RESULTS.json": "104cafe61324ef618632d2bb12b414014b4403b8c495511f6b4eba177b921847"
+  }
+}

@@ -1,0 +1,1933 @@
+{
+  "leave_event_out": [
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": 0.05,
+          "observed": 1.39469697,
+          "upper": 2.587878788
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 2.083333333,
+          "observed": 3.15,
+          "upper": 4.671212121
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.61026936,
+          "observed": 17.835648148,
+          "upper": 19.845328283
+        }
+      },
+      "omitted": "CLICK-CALLBACK-ARGS",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": 0.176262626,
+          "observed": 0.839141414,
+          "upper": 1.180050505
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.527777778,
+          "observed": 2.594444444,
+          "upper": 3.244444444
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 16.188973064,
+          "observed": 16.993897306,
+          "upper": 18.424873737
+        }
+      },
+      "omitted": "CLICK-OPTION-NAME",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 7
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.540909091,
+          "observed": 0.746969697,
+          "upper": 1.606818182
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.160714286,
+          "observed": 2.292857143,
+          "upper": 3.54025974
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.59636544,
+          "observed": 17.703373016,
+          "upper": 19.726957071
+        }
+      },
+      "omitted": "FLASK-AS-VIEW",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.366666667,
+          "observed": 0.978030303,
+          "upper": 1.962878788
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.666666667,
+          "observed": 2.733333333,
+          "upper": 4.046212121
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.61026936,
+          "observed": 17.835648148,
+          "upper": 19.845328283
+        }
+      },
+      "omitted": "FLASK-QUERY-STRING",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -1.131235431,
+          "observed": 0.16013986,
+          "upper": 1.148484848
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.267857143,
+          "observed": 2.471428571,
+          "upper": 3.779395604
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 16.265141109,
+          "observed": 18.372148685,
+          "upper": 20.663243007
+        }
+      },
+      "omitted": "GIT-DIFF-ADDED",
+      "panel": "heldout",
+      "reads": 20,
+      "removed_assignments": 2,
+      "shared_texts": 92,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.086363636,
+          "observed": 0.765909091,
+          "upper": 1.606818182
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 2.083333333,
+          "observed": 2.233333333,
+          "upper": 3.383333333
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 17.988215488,
+          "observed": 20.095223064,
+          "upper": 20.673926768
+        }
+      },
+      "omitted": "GIT-HOOK-REF-UPDATE",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 4,
+      "shared_texts": 90,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 10
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.229312354,
+          "observed": 1.129370629,
+          "upper": 2.047843823
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.733333333,
+          "observed": 2.9,
+          "upper": 4.15
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 16.303742554,
+          "observed": 18.390718078,
+          "upper": 20.573766511
+        }
+      },
+      "omitted": "NODE-HTTP-SETHEADERS",
+      "panel": "heldout",
+      "reads": 20,
+      "removed_assignments": 2,
+      "shared_texts": 92,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.475524476,
+          "observed": 0.902097902,
+          "upper": 1.76958042
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.435714286,
+          "observed": 2.542857143,
+          "upper": 3.82032967
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.792679543,
+          "observed": 17.879655067,
+          "upper": 19.626796814
+        }
+      },
+      "omitted": "NODE-NET-ADDRESS",
+      "panel": "heldout",
+      "reads": 20,
+      "removed_assignments": 4,
+      "shared_texts": 90,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.540909091,
+          "observed": 0.746969697,
+          "upper": 1.568939394
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.160714286,
+          "observed": 2.292857143,
+          "upper": 3.502380952
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.59636544,
+          "observed": 17.703373016,
+          "upper": 19.726957071
+        }
+      },
+      "omitted": "NODE-QUERY-DECODER",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.503030303,
+          "observed": 0.765909091,
+          "upper": 1.606818182
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.041666667,
+          "observed": 2.233333333,
+          "upper": 3.383333333
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 16.107428451,
+          "observed": 18.214436027,
+          "upper": 20.673926768
+        }
+      },
+      "omitted": "REQUESTS-HISTORY",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 4,
+      "shared_texts": 90,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.505555556,
+          "observed": 0.839141414,
+          "upper": 1.716666667
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.527777778,
+          "observed": 2.594444444,
+          "upper": 3.8
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.61026936,
+          "observed": 17.835648148,
+          "upper": 19.845328283
+        }
+      },
+      "omitted": "REQUESTS-JSON-STATUS",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.327777778,
+          "observed": 1.048290598,
+          "upper": 1.759401709
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.097344322,
+          "observed": 2.250915751,
+          "upper": 3.092216117
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 17.963980464,
+          "observed": 19.732142857,
+          "upper": 21.746794872
+        }
+      },
+      "omitted": "MPL-CALLBACK",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 8,
+      "shared_texts": 86,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 16
+        }
+      ],
+      "unknown": 9
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.951709402,
+          "observed": 0.424358974,
+          "upper": 1.135470085
+        },
+        "abstain_minus_weight_errors": {
+          "lower": -0.207142857,
+          "observed": 0.946428571,
+          "upper": 2.079395604
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.352869353,
+          "observed": 16.850198413,
+          "upper": 18.864850427
+        }
+      },
+      "omitted": "MPL-PROJECTION",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.560683761,
+          "observed": 0.593162393,
+          "upper": 1.535042735
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 0.725549451,
+          "observed": 1.754120879,
+          "upper": 3.117857143
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 17.963980464,
+          "observed": 20.218253968,
+          "upper": 22.232905983
+        }
+      },
+      "omitted": "PY-SITE-USER",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 8,
+      "shared_texts": 86,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 16
+        }
+      ],
+      "unknown": 11
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.438888889,
+          "observed": 0.937179487,
+          "upper": 1.870512821
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 0.889010989,
+          "observed": 2.042582418,
+          "upper": 3.300549451
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 17.963980464,
+          "observed": 20.218253968,
+          "upper": 22.232905983
+        }
+      },
+      "omitted": "PY-SSL-DEFAULTS",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 8,
+      "shared_texts": 86,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 16
+        }
+      ],
+      "unknown": 11
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.329487179,
+          "observed": 1.024358974,
+          "upper": 1.891025641
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.60952381,
+          "observed": 2.838095238,
+          "upper": 3.737728938
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.075091575,
+          "observed": 15.357142857,
+          "upper": 17.371794872
+        }
+      },
+      "omitted": "SK-VOTE-WEIGHTS",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 16
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.296947497,
+          "observed": 1.079120879,
+          "upper": 2.123565324
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 0.447619048,
+          "observed": 1.601190476,
+          "upper": 3.067490842
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.352869353,
+          "observed": 16.850198413,
+          "upper": 18.864850427
+        }
+      },
+      "omitted": "SP-VORONOI-POINTS",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        }
+      ],
+      "unknown": 12
+    }
+  ],
+  "leave_family_out": [
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": 0.642424242,
+          "observed": 1.319191919,
+          "upper": 1.66010101
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 2.15,
+          "observed": 3.2,
+          "upper": 3.85
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.835137085,
+          "observed": 16.640061328,
+          "upper": 18.12725469
+        }
+      },
+      "omitted": "CLICK",
+      "panel": "heldout",
+      "reads": 18,
+      "removed_assignments": 12,
+      "shared_texts": 82,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 7,
+          "panel": "heldout",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 7
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.436363636,
+          "observed": 0.790909091,
+          "upper": 1.676262626
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.583333333,
+          "observed": 2.566666667,
+          "upper": 3.827777778
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.767316017,
+          "observed": 17.000811688,
+          "upper": 18.905573593
+        }
+      },
+      "omitted": "FLASK",
+      "panel": "heldout",
+      "reads": 17,
+      "removed_assignments": 12,
+      "shared_texts": 82,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 4,
+          "texts": 20
+        },
+        {
+          "editor": "Qwen",
+          "events": 7,
+          "panel": "heldout",
+          "reads": 4,
+          "texts": 20
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.726515152,
+          "observed": 0.182575758,
+          "upper": 1.129545455
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 2.333333333,
+          "observed": 2.483333333,
+          "upper": 3.758333333
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 19.273388648,
+          "observed": 21.701689514,
+          "upper": 22.280393218
+        }
+      },
+      "omitted": "GIT",
+      "panel": "heldout",
+      "reads": 19,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "Qwen",
+          "events": 7,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 10
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.336363636,
+          "observed": 0.974242424,
+          "upper": 1.720454545
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.541666667,
+          "observed": 2.65,
+          "upper": 3.83030303
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.983089827,
+          "observed": 17.090097403,
+          "upper": 18.987418831
+        }
+      },
+      "omitted": "NODE",
+      "panel": "heldout",
+      "reads": 18,
+      "removed_assignments": 12,
+      "shared_texts": 82,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 7,
+          "panel": "heldout",
+          "reads": 4,
+          "texts": 16
+        },
+        {
+          "editor": "Qwen",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 24
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.602020202,
+          "observed": 0.652525253,
+          "upper": 1.465151515
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.093434343,
+          "observed": 2.288888889,
+          "upper": 3.383333333
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 15.657467532,
+          "observed": 17.890963203,
+          "upper": 20.666937229
+        }
+      },
+      "omitted": "REQUESTS",
+      "panel": "heldout",
+      "reads": 18,
+      "removed_assignments": 10,
+      "shared_texts": 84,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 8,
+          "panel": "heldout",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 7,
+          "panel": "heldout",
+          "reads": 4,
+          "texts": 20
+        },
+        {
+          "editor": "GLM",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 5,
+          "texts": 22
+        },
+        {
+          "editor": "Qwen",
+          "events": 6,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.832967033,
+          "observed": 0.535164835,
+          "upper": 1.170879121
+        },
+        "abstain_minus_weight_errors": {
+          "lower": -0.072527473,
+          "observed": 1.039377289,
+          "upper": 1.839010989
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 16.396520147,
+          "observed": 18.49702381,
+          "upper": 20.511675824
+        }
+      },
+      "omitted": "MPL",
+      "panel": "six_source",
+      "reads": 18,
+      "removed_assignments": 14,
+      "shared_texts": 80,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 4,
+          "panel": "six_source",
+          "reads": 3,
+          "texts": 14
+        },
+        {
+          "editor": "Qwen",
+          "events": 4,
+          "panel": "six_source",
+          "reads": 3,
+          "texts": 14
+        }
+      ],
+      "unknown": 9
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.646153846,
+          "observed": 0.507692308,
+          "upper": 1.464835165
+        },
+        "abstain_minus_weight_errors": {
+          "lower": -0.457142857,
+          "observed": 0.571428571,
+          "upper": 1.954395604
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 17.735805861,
+          "observed": 20.245535714,
+          "upper": 22.260187729
+        }
+      },
+      "omitted": "PY",
+      "panel": "six_source",
+      "reads": 18,
+      "removed_assignments": 16,
+      "shared_texts": 78,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 4,
+          "panel": "six_source",
+          "reads": 3,
+          "texts": 14
+        },
+        {
+          "editor": "Qwen",
+          "events": 4,
+          "panel": "six_source",
+          "reads": 3,
+          "texts": 12
+        }
+      ],
+      "unknown": 10
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.329487179,
+          "observed": 1.024358974,
+          "upper": 1.891025641
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 1.60952381,
+          "observed": 2.838095238,
+          "upper": 3.737728938
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.075091575,
+          "observed": 15.357142857,
+          "upper": 17.371794872
+        }
+      },
+      "omitted": "SK",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 20
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 16
+        }
+      ],
+      "unknown": 12
+    },
+    {
+      "metrics": {
+        "abstain_minus_random_errors": {
+          "lower": -0.296947497,
+          "observed": 1.079120879,
+          "upper": 2.123565324
+        },
+        "abstain_minus_weight_errors": {
+          "lower": 0.447619048,
+          "observed": 1.601190476,
+          "upper": 3.067490842
+        },
+        "weight_minus_random_width_pp": {
+          "lower": 14.352869353,
+          "observed": 16.850198413,
+          "upper": 18.864850427
+        }
+      },
+      "omitted": "SP",
+      "panel": "six_source",
+      "reads": 20,
+      "removed_assignments": 6,
+      "shared_texts": 88,
+      "strata": [
+        {
+          "editor": "GLM",
+          "events": 10,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "Qwen",
+          "events": 9,
+          "panel": "heldout",
+          "reads": 6,
+          "texts": 26
+        },
+        {
+          "editor": "GLM",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        },
+        {
+          "editor": "Qwen",
+          "events": 5,
+          "panel": "six_source",
+          "reads": 4,
+          "texts": 18
+        }
+      ],
+      "unknown": 12
+    }
+  ],
+  "overall": {
+    "metrics": {
+      "abstain_minus_random_errors": {
+        "lower": -0.482517483,
+        "lower_witness": [
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "2430c67de089202025b8",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "4332c850c5635aef150d",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "48dc43902c4f4d8f21bd",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "b3719739a6cfb1e0f02d",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "d4052faaddd1cd3ca7d1",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "36bff2a813c1432c82b3",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "ac8ff1946a8f11f717cd",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "0b8acfaf5af527",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "34f5b120e82e36",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "a3d230b49be870",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "PY-SITE-USER",
+            "id": "c225861ee3941f",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "PY-SSL-DEFAULTS",
+            "id": "df8c6beefa9425",
+            "panel": "six_source",
+            "reference": "unknown"
+          }
+        ],
+        "observed": 0.898601399,
+        "upper": 1.83951049,
+        "upper_witness": [
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "2430c67de089202025b8",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "4332c850c5635aef150d",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "48dc43902c4f4d8f21bd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "b3719739a6cfb1e0f02d",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "d4052faaddd1cd3ca7d1",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "36bff2a813c1432c82b3",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "ac8ff1946a8f11f717cd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "0b8acfaf5af527",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "34f5b120e82e36",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "a3d230b49be870",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "PY-SITE-USER",
+            "id": "c225861ee3941f",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "PY-SSL-DEFAULTS",
+            "id": "df8c6beefa9425",
+            "panel": "six_source",
+            "reference": "fail"
+          }
+        ]
+      },
+      "abstain_minus_weight_errors": {
+        "lower": 1.292857143,
+        "lower_witness": [
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "2430c67de089202025b8",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "4332c850c5635aef150d",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "48dc43902c4f4d8f21bd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "b3719739a6cfb1e0f02d",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "d4052faaddd1cd3ca7d1",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "36bff2a813c1432c82b3",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "ac8ff1946a8f11f717cd",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "0b8acfaf5af527",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "34f5b120e82e36",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "a3d230b49be870",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "PY-SITE-USER",
+            "id": "c225861ee3941f",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "PY-SSL-DEFAULTS",
+            "id": "df8c6beefa9425",
+            "panel": "six_source",
+            "reference": "unknown"
+          }
+        ],
+        "observed": 2.471428571,
+        "upper": 3.754395604,
+        "upper_witness": [
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "2430c67de089202025b8",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "4332c850c5635aef150d",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "48dc43902c4f4d8f21bd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "b3719739a6cfb1e0f02d",
+            "panel": "heldout",
+            "reference": "fail"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "d4052faaddd1cd3ca7d1",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "36bff2a813c1432c82b3",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "ac8ff1946a8f11f717cd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "0b8acfaf5af527",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "34f5b120e82e36",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "a3d230b49be870",
+            "panel": "six_source",
+            "reference": "fail"
+          },
+          {
+            "event": "PY-SITE-USER",
+            "id": "c225861ee3941f",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "PY-SSL-DEFAULTS",
+            "id": "df8c6beefa9425",
+            "panel": "six_source",
+            "reference": "fail"
+          }
+        ]
+      },
+      "weight_minus_random_width_pp": {
+        "lower": 16.461455211,
+        "lower_witness": [
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "2430c67de089202025b8",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "4332c850c5635aef150d",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "48dc43902c4f4d8f21bd",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "b3719739a6cfb1e0f02d",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "d4052faaddd1cd3ca7d1",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "36bff2a813c1432c82b3",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "ac8ff1946a8f11f717cd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "0b8acfaf5af527",
+            "panel": "six_source",
+            "reference": "pass"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "34f5b120e82e36",
+            "panel": "six_source",
+            "reference": "pass"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "a3d230b49be870",
+            "panel": "six_source",
+            "reference": "pass"
+          },
+          {
+            "event": "PY-SITE-USER",
+            "id": "c225861ee3941f",
+            "panel": "six_source",
+            "reference": "pass"
+          },
+          {
+            "event": "PY-SSL-DEFAULTS",
+            "id": "df8c6beefa9425",
+            "panel": "six_source",
+            "reference": "pass"
+          }
+        ],
+        "observed": 18.548430736,
+        "upper": 20.563082751,
+        "upper_witness": [
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "2430c67de089202025b8",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "4332c850c5635aef150d",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "48dc43902c4f4d8f21bd",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "b3719739a6cfb1e0f02d",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "CLICK-OPTION-NAME",
+            "id": "d4052faaddd1cd3ca7d1",
+            "panel": "heldout",
+            "reference": "unknown"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "36bff2a813c1432c82b3",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "GIT-HOOK-REF-UPDATE",
+            "id": "ac8ff1946a8f11f717cd",
+            "panel": "heldout",
+            "reference": "pass"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "0b8acfaf5af527",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "34f5b120e82e36",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "MPL-CALLBACK",
+            "id": "a3d230b49be870",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "PY-SITE-USER",
+            "id": "c225861ee3941f",
+            "panel": "six_source",
+            "reference": "unknown"
+          },
+          {
+            "event": "PY-SSL-DEFAULTS",
+            "id": "df8c6beefa9425",
+            "panel": "six_source",
+            "reference": "unknown"
+          }
+        ]
+      }
+    },
+    "reads": 21,
+    "shared_texts": 94,
+    "strata": [
+      {
+        "editor": "GLM",
+        "events": 10,
+        "panel": "heldout",
+        "reads": 6,
+        "texts": 26
+      },
+      {
+        "editor": "Qwen",
+        "events": 9,
+        "panel": "heldout",
+        "reads": 6,
+        "texts": 26
+      },
+      {
+        "editor": "GLM",
+        "events": 6,
+        "panel": "six_source",
+        "reads": 5,
+        "texts": 22
+      },
+      {
+        "editor": "Qwen",
+        "events": 6,
+        "panel": "six_source",
+        "reads": 4,
+        "texts": 20
+      }
+    ],
+    "unknown": 12
+  },
+  "percent": 20
+}

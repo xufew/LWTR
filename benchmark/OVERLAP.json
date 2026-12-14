@@ -1,0 +1,64 @@
+{
+  "heldout_contrast": {
+    "repeated_texts": [
+      {
+        "candidate_sha256": "1a0044333f4ceaf3596073ed6d663548078a34328b5b70951fcfa5fc9b478e7d",
+        "contrast": "926a8f54a48e11ab4bfba7e7",
+        "heldout": "24188cc75853e4b7458b8b57",
+        "source": "acd698a5c83d73901d4da47ba9cd04f930b8ef50"
+      },
+      {
+        "candidate_sha256": "1d40b8bf0b73f206ff9f6638ac1cf5650b46145af6957e19cdc50c9ebd5297d6",
+        "contrast": "198265fafca5aa492e508734",
+        "heldout": "00c5aa7f34e60448880e2dbe",
+        "source": "acd698a5c83d73901d4da47ba9cd04f930b8ef50"
+      },
+      {
+        "candidate_sha256": "0fdbb3dd5a0ca2b12ead05d2daac42a09957a858d5b3965e9845c04f1daaa991",
+        "contrast": "ec0df447f3626786dda24801",
+        "heldout": "10defe1845209c2dcba49100",
+        "source": "d843e319f88f85323ec9865529170181d04b7361"
+      },
+      {
+        "candidate_sha256": "642997548e5e653f4077872c2c692af79ce0c853d56ff2c7a7e329b068c725ad",
+        "contrast": "44af5e0c570e40c9eba7d888",
+        "heldout": "26974ba7c62cd600134a8e0b",
+        "source": "d843e319f88f85323ec9865529170181d04b7361"
+      }
+    ],
+    "shared_events": [
+      "acd698a5c83d73901d4da47ba9cd04f930b8ef50",
+      "d843e319f88f85323ec9865529170181d04b7361"
+    ]
+  },
+  "six_contrast": {
+    "repeated_texts": [
+      {
+        "candidate_sha256": "190d14c3fbbef7d45125dee249952811d6093baa06fac05bacb116a770a9f4ed",
+        "contrast": "36b7f35507eda1dc19e3ef96",
+        "six": "bd812ea313ed13e8d134b8d7",
+        "source": "35f041dd0171f575fc3adce1709b31fdf45a5ff6"
+      },
+      {
+        "candidate_sha256": "494eec5d18c1bea0f9409eeb09b10f45619613cd4e593e40599cc1c93df9da8c",
+        "contrast": "376af0c91039e774c874c445",
+        "six": "a803cdb1c6391d5a2611c1bd",
+        "source": "35f041dd0171f575fc3adce1709b31fdf45a5ff6"
+      },
+      {
+        "candidate_sha256": "8fe032a9a19ffd9f4e3314d99c12bc4f85e75d7d36804885c847458275c2ff19",
+        "contrast": "ab70fab77a55dde62f939dc2",
+        "six": "0ffc51318d438235bf22317d",
+        "source": "ebac44a3a0bf39d2919e90a522e2b0abe21029ac"
+      }
+    ],
+    "shared_events": [
+      "35f041dd0171f575fc3adce1709b31fdf45a5ff6",
+      "ebac44a3a0bf39d2919e90a522e2b0abe21029ac"
+    ]
+  },
+  "six_heldout": {
+    "repeated_texts": [],
+    "shared_events": []
+  }
+}

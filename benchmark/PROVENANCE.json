@@ -1,0 +1,14 @@
+{
+  "contrast": {
+    "archive": "LWTR-natural-error-pairs.zip",
+    "sha256": "fb9b4d3bc549967c68f18ee4a6ba0b5f34db3642b95576418fa31e7ccc1619d1"
+  },
+  "heldout": {
+    "archive": "LWTR-heldout-judge-final-replay.zip",
+    "sha256": "8ad74e43024b4faf70f297b2d820b18dca603e1d12833b8ea067ff9258be1fab"
+  },
+  "six": {
+    "archive": "LWTR-six-source-judge-recovery.zip",
+    "sha256": "10a39c7cb3de1c306918a17c439b3423435a35956929d8df25c81c159159ffb0"
+  }
+}
