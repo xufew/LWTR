@@ -2,7 +2,7 @@
 
 **Comparing Local and Document-Wide Editing Permissions with Published Corrections**
 
-The three packages let readers evaluate a new grader, trace grades to revisions and replay the fixed-budget comparisons without calling a model. They cover the historical rewrite panels, matched errors, prospective RFC draw and supplementary census. Earlier permission studies and private service logs are outside this release.
+The five packages let readers evaluate a new grader, trace grades to revisions and replay the fixed-budget comparisons without calling a model. They cover the historical rewrite panels, matched errors, prospective RFC draw, supplementary census, population analysis and executable facts. Earlier permission studies and private service logs are outside this release.
 
 ## Reproduce the results
 
@@ -12,7 +12,7 @@ Download the repository, extract it and run this command in the directory that c
 python3 -I -S -B reproduce.py
 ```
 
-The command checks the release manifests, replays all three packages and compares the stored graders with the external scoring interface. It writes temporary files outside the data directories.
+The command checks the release manifests, replays all five packages and compares the stored graders with the external scoring interface. The default replay uses stored fixtures. To compare those fixtures with fresh SQLite and ECMAScript results, install Node.js with support for String.prototype.at and run `python3 -I -S -B reproduce.py --probes`. Only the fixed, authored expressions run.
 
 | Question | Where to look |
 |---|---|
@@ -22,6 +22,8 @@ The command checks the release manifests, replays all three packages and compare
 | How were the 60 new RFC corrections selected? | [Source screening](prospective/intake/README.md) and [protocol](prospective/PROTOCOL.md) |
 | What happened in the 24 pairs selected in advance? | [Results and event ledger](prospective/REPORT.md), [reading A](prospective/readings/A.jsonl) and [reading B](prospective/readings/B.jsonl) |
 | What happens when all 47 eligible RFC pairs are included? | [Supplementary results](census/REPORT.md), [paired comparisons](census/results/contrasts.csv) and [audit costs](census/results/timing.json) |
+| How do the audit results change across target populations? | [Population analysis](population/REPORT.md), [protocol](population/PROTOCOL.md) and [sensitivity checks](population/ROBUSTNESS.md) |
+| How do graders handle facts checked with SQLite and ECMAScript? | [Executable facts](facts/REPORT.md) and [protocol](facts/PROTOCOL.md) |
 
 Keep the matched-error panel separate from the two historical rewrite panels. The prospective RFC study uses one pair per eligible source. The later census includes all eligible pairs from the same 24 RFCs, preserves the first 48 grades and reports a separate full rereading. Its 91 texts differ from the 94 in the historical audit. The two masked Codex readings share a model family. Their agreement provides a partial reference, and unresolved grades stay open.
 
@@ -42,6 +44,8 @@ Use fresh output paths on each run. For the historical panels, choose `six`, `he
 - [Historical judge benchmark and audit budgets](packages/LWTR-benchmark-v1.zip)
 - [Prospective RFC study](packages/LWTR-prospective-audit-v1.zip)
 - [Supplementary RFC census, decision costs and eight grader configurations](packages/LWTR-rfc-census-v1.zip)
+- [RFC population analysis](packages/LWTR-rfc-population-v1.zip)
+- [Executable facts](packages/LWTR-executable-facts-v1.zip)
 - [SHA-256 checksums](SHA256SUMS)
 
-The [benchmark](benchmark/), [prospective](prospective/) and [census](census/) directories mirror their respective ZIPs. Each package has a separate README and offline entry point. Keep the [upstream notices](benchmark/notices/) and [RFC attribution](prospective/intake/SOURCE_NOTICES.md) with the relevant materials. Model revisions are research outputs and can contain factual errors.
+The [benchmark](benchmark/), [prospective](prospective/), [census](census/), [population](population/) and [facts](facts/) directories mirror their respective ZIPs. For either new package, extract its files in the corresponding directory next to the extracted `prospective/` and `census/` directories. See the [population instructions](population/README.md) and [executable facts instructions](facts/README.md). The population ZIP includes a copy of [the RFC source notices](prospective/intake/SOURCE_NOTICES.md). Keep the [upstream notices](benchmark/notices/) and [RFC attribution](prospective/intake/SOURCE_NOTICES.md) with the relevant materials. Model revisions are research outputs and can contain factual errors.

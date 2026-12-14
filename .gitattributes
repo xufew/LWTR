@@ -4,3 +4,6 @@ prospective/** -text
 *.py -text
 census/** -text
 census/inputs/*.zip binary
+population/** -text
+facts/** -text
+SHA256SUMS -text

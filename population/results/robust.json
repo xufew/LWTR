@@ -1,0 +1,1564 @@
+[
+  {
+    "bounds_pp": [
+      0.0,
+      20.0
+    ],
+    "editor": "GLM",
+    "events": 10,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -10.0,
+        30.0
+      ],
+      "2": [
+        -20.0,
+        40.0
+      ],
+      "3": [
+        -30.0,
+        50.0
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "CLICK-CALLBACK-ARGS",
+            "f4d9bafd3acf31f35975"
+          ]
+        ],
+        [
+          [
+            "CLICK-CALLBACK-ARGS",
+            "c001e4083667f9a8eae5"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "CLICK-CALLBACK-ARGS",
+            "f4d9bafd3acf31f35975"
+          ],
+          [
+            "FLASK-QUERY-STRING",
+            "b1daf9247b5d0c8807f7"
+          ]
+        ],
+        [
+          [
+            "CLICK-CALLBACK-ARGS",
+            "c001e4083667f9a8eae5"
+          ],
+          [
+            "CLICK-OPTION-NAME",
+            "3ab103cc2f1ba6a8b364"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "CLICK-CALLBACK-ARGS",
+            "f4d9bafd3acf31f35975"
+          ],
+          [
+            "FLASK-QUERY-STRING",
+            "b1daf9247b5d0c8807f7"
+          ],
+          [
+            "GIT-HOOK-REF-UPDATE",
+            "00eb6da48008a65a5b24"
+          ]
+        ],
+        [
+          [
+            "CLICK-CALLBACK-ARGS",
+            "c001e4083667f9a8eae5"
+          ],
+          [
+            "CLICK-OPTION-NAME",
+            "3ab103cc2f1ba6a8b364"
+          ],
+          [
+            "FLASK-QUERY-STRING",
+            "bae2b1de74e574b0b1bc"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "heldout",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 24,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 26
+  },
+  {
+    "bounds_pp": [
+      -33.33333333,
+      0.0
+    ],
+    "editor": "Qwen",
+    "events": 9,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -44.44444444,
+        11.11111111
+      ],
+      "2": [
+        -55.55555556,
+        22.22222222
+      ],
+      "3": [
+        -66.66666667,
+        33.33333333
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "FLASK-AS-VIEW",
+            "82f29ebfdc184bdf1e56"
+          ]
+        ],
+        [
+          [
+            "FLASK-AS-VIEW",
+            "3cf23a68072ebb863ff7"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "FLASK-AS-VIEW",
+            "82f29ebfdc184bdf1e56"
+          ],
+          [
+            "NODE-QUERY-DECODER",
+            "b36aaa7487bd46df2ffa"
+          ]
+        ],
+        [
+          [
+            "FLASK-AS-VIEW",
+            "3cf23a68072ebb863ff7"
+          ],
+          [
+            "GIT-DIFF-ADDED",
+            "71364fdc89570c301104"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "FLASK-AS-VIEW",
+            "82f29ebfdc184bdf1e56"
+          ],
+          [
+            "NODE-QUERY-DECODER",
+            "b36aaa7487bd46df2ffa"
+          ],
+          [
+            "REQUESTS-HISTORY",
+            "e6ca47c2208911e80921"
+          ]
+        ],
+        [
+          [
+            "FLASK-AS-VIEW",
+            "3cf23a68072ebb863ff7"
+          ],
+          [
+            "GIT-DIFF-ADDED",
+            "71364fdc89570c301104"
+          ],
+          [
+            "GIT-DIFF-ADDED",
+            "9901d63c68b2682ce78f"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "heldout",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 21,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 26
+  },
+  {
+    "bounds_pp": [
+      -16.66666667,
+      8.33333333
+    ],
+    "editor": "GLM",
+    "events": 12,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -25.0,
+        16.66666667
+      ],
+      "2": [
+        -33.33333333,
+        25.0
+      ],
+      "3": [
+        -41.66666667,
+        33.33333333
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC3066-E336",
+            "5210fbd367db0b1368e8dd28"
+          ]
+        ],
+        [
+          [
+            "RFC2045-E2586",
+            "ac376e58cb929cb987d65859"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC3066-E336",
+            "5210fbd367db0b1368e8dd28"
+          ],
+          [
+            "RFC3777-E4179",
+            "08f75e73214caad833a70d8c"
+          ]
+        ],
+        [
+          [
+            "RFC2045-E2586",
+            "ac376e58cb929cb987d65859"
+          ],
+          [
+            "RFC3066-E336",
+            "99d5b6953850f77c992c8642"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC3066-E336",
+            "5210fbd367db0b1368e8dd28"
+          ],
+          [
+            "RFC3777-E4179",
+            "08f75e73214caad833a70d8c"
+          ],
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ]
+        ],
+        [
+          [
+            "RFC2045-E2586",
+            "ac376e58cb929cb987d65859"
+          ],
+          [
+            "RFC3066-E336",
+            "99d5b6953850f77c992c8642"
+          ],
+          [
+            "RFC3777-E4179",
+            "e39171244e524518b68a50d4"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "prospective",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 21,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 24
+  },
+  {
+    "bounds_pp": [
+      0.0,
+      16.66666667
+    ],
+    "editor": "Qwen",
+    "events": 12,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -8.33333333,
+        25.0
+      ],
+      "2": [
+        -16.66666667,
+        33.33333333
+      ],
+      "3": [
+        -25.0,
+        41.66666667
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC1542-E544",
+            "6e49345bd33f76b5b676f35f"
+          ]
+        ],
+        [
+          [
+            "RFC3393-E6981",
+            "a08ce74c4f3611775bb567f7"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC1542-E544",
+            "6e49345bd33f76b5b676f35f"
+          ],
+          [
+            "RFC1542-E544",
+            "8a81e9077ab8f6775eb42a4b"
+          ]
+        ],
+        [
+          [
+            "RFC3393-E6981",
+            "a08ce74c4f3611775bb567f7"
+          ],
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC1542-E544",
+            "6e49345bd33f76b5b676f35f"
+          ],
+          [
+            "RFC1542-E544",
+            "8a81e9077ab8f6775eb42a4b"
+          ],
+          [
+            "RFC3393-E6981",
+            "54ed261e77f6f5228bef840d"
+          ]
+        ],
+        [
+          [
+            "RFC3393-E6981",
+            "a08ce74c4f3611775bb567f7"
+          ],
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "prospective",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 22,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 24
+  },
+  {
+    "bounds_pp": [
+      -1.28205128,
+      10.25641026
+    ],
+    "editor": "GLM",
+    "events": 13,
+    "grades": "a",
+    "k_bounds_pp": {
+      "1": [
+        -8.97435897,
+        17.94871795
+      ],
+      "2": [
+        -16.66666667,
+        25.64102564
+      ],
+      "3": [
+        -24.35897436,
+        33.33333333
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ],
+          [
+            "RFC4872-E930",
+            "a9d087223136ad77aa2f1878"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ],
+          [
+            "RFC4872-E930",
+            "5ac8665999e6491b1222f902"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 44,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 48
+  },
+  {
+    "bounds_pp": [
+      -3.84615385,
+      7.69230769
+    ],
+    "editor": "GLM",
+    "events": 13,
+    "grades": "b",
+    "k_bounds_pp": {
+      "1": [
+        -11.53846154,
+        15.38461538
+      ],
+      "2": [
+        -19.23076923,
+        23.07692308
+      ],
+      "3": [
+        -26.92307692,
+        30.76923077
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ],
+          [
+            "RFC4872-E930",
+            "a9d087223136ad77aa2f1878"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ],
+          [
+            "RFC4872-E930",
+            "5ac8665999e6491b1222f902"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 46,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 48
+  },
+  {
+    "bounds_pp": [
+      -8.97435897,
+      10.25641026
+    ],
+    "editor": "GLM",
+    "events": 13,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -16.66666667,
+        17.94871795
+      ],
+      "2": [
+        -24.35897436,
+        25.64102564
+      ],
+      "3": [
+        -32.05128205,
+        33.33333333
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ],
+          [
+            "RFC4872-E930",
+            "a9d087223136ad77aa2f1878"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ],
+          [
+            "RFC4872-E930",
+            "5ac8665999e6491b1222f902"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 43,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 48
+  },
+  {
+    "bounds_pp": [
+      -8.97435897,
+      10.25641026
+    ],
+    "editor": "GLM",
+    "events": 13,
+    "grades": "timed",
+    "k_bounds_pp": {
+      "1": [
+        -16.66666667,
+        17.94871795
+      ],
+      "2": [
+        -24.35897436,
+        25.64102564
+      ],
+      "3": [
+        -32.05128205,
+        33.33333333
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC4028-E632",
+            "be8ba29fd1a35b1c59891102"
+          ],
+          [
+            "RFC4326-E726",
+            "07e43331b3e128a2534e66e1"
+          ],
+          [
+            "RFC4872-E930",
+            "a9d087223136ad77aa2f1878"
+          ]
+        ],
+        [
+          [
+            "RFC4028-E632",
+            "f989e9d9ac61bdf486e6dc64"
+          ],
+          [
+            "RFC4326-E726",
+            "152b7703f1b9970c842442fb"
+          ],
+          [
+            "RFC4872-E930",
+            "5ac8665999e6491b1222f902"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 43,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 48
+  },
+  {
+    "bounds_pp": [
+      -3.84615385,
+      7.69230769
+    ],
+    "editor": "Qwen",
+    "events": 13,
+    "grades": "a",
+    "k_bounds_pp": {
+      "1": [
+        -11.53846154,
+        15.38461538
+      ],
+      "2": [
+        -19.23076923,
+        23.07692308
+      ],
+      "3": [
+        -26.92307692,
+        30.76923077
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ],
+          [
+            "RFC5651-E3843",
+            "3a4213779f043e4fbc6d7e50"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ],
+          [
+            "RFC3981-E199",
+            "dd33749312a58e016b509543"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 41,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 43
+  },
+  {
+    "bounds_pp": [
+      0.0,
+      11.53846154
+    ],
+    "editor": "Qwen",
+    "events": 13,
+    "grades": "b",
+    "k_bounds_pp": {
+      "1": [
+        -7.69230769,
+        19.23076923
+      ],
+      "2": [
+        -15.38461538,
+        26.92307692
+      ],
+      "3": [
+        -23.07692308,
+        34.61538462
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ],
+          [
+            "RFC5651-E3843",
+            "3a4213779f043e4fbc6d7e50"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ],
+          [
+            "RFC3981-E199",
+            "dd33749312a58e016b509543"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 41,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 43
+  },
+  {
+    "bounds_pp": [
+      1.28205128,
+      14.1025641
+    ],
+    "editor": "Qwen",
+    "events": 13,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -6.41025641,
+        21.79487179
+      ],
+      "2": [
+        -14.1025641,
+        29.48717949
+      ],
+      "3": [
+        -21.79487179,
+        37.17948718
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC3530-E2613",
+            "098bf3795ede46a14f93e597"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC3530-E2613",
+            "098bf3795ede46a14f93e597"
+          ],
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC3530-E2613",
+            "098bf3795ede46a14f93e597"
+          ],
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ],
+          [
+            "RFC3981-E199",
+            "dd33749312a58e016b509543"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 1,
+    "min_reopen": 1,
+    "panel": "rfc47",
+    "remove_witness": [
+      "RFC1542-E544"
+    ],
+    "reopen_witness": [
+      [
+        "RFC3530-E2613",
+        "098bf3795ede46a14f93e597"
+      ]
+    ],
+    "settled": 39,
+    "sign": 1,
+    "single_remove": [
+      "RFC1542-E544"
+    ],
+    "single_reopen": [
+      [
+        "RFC3530-E2613",
+        "098bf3795ede46a14f93e597"
+      ],
+      [
+        "RFC3977-E1524",
+        "b42cd091bc882eaf7f1e7e15"
+      ],
+      [
+        "RFC3981-E199",
+        "5bd77f4c7cc290383fa23371"
+      ],
+      [
+        "RFC5651-E3843",
+        "3a4213779f043e4fbc6d7e50"
+      ],
+      [
+        "RFC6428-E3629",
+        "1aabade65276661af3897ed6"
+      ],
+      [
+        "RFC8276-E7050",
+        "1ff5ba27d4f4511d553a9039"
+      ],
+      [
+        "RFC1542-E544",
+        "6e49345bd33f76b5b676f35f"
+      ],
+      [
+        "RFC1542-E544",
+        "8a81e9077ab8f6775eb42a4b"
+      ],
+      [
+        "RFC1542-E544",
+        "bd26876a641bacbea6ff1dad"
+      ],
+      [
+        "RFC3393-E6981",
+        "1d9c00c03cbdded5975cf272"
+      ],
+      [
+        "RFC3393-E6981",
+        "54ed261e77f6f5228bef840d"
+      ],
+      [
+        "RFC5595-E3816",
+        "5200a5eebf7eab8f21812a1b"
+      ],
+      [
+        "RFC5595-E3816",
+        "9d1c7c42b467ec28bf74d5c8"
+      ],
+      [
+        "RFC6374-E4000",
+        "63a8b8ae02e921b8aeedda1e"
+      ],
+      [
+        "RFC6374-E4000",
+        "ef7eca4378027c431f698cdc"
+      ],
+      [
+        "RFC4294-E139",
+        "2fda228680bb427b460b80b0"
+      ],
+      [
+        "RFC5385-E3781",
+        "0d721a76c37048187f147eab"
+      ],
+      [
+        "RFC5385-E3781",
+        "824cb9260b4d564e533d5f70"
+      ],
+      [
+        "RFC5491-E1888",
+        "654335f149455ba5722df208"
+      ],
+      [
+        "RFC5491-E1888",
+        "831cbced790d9adb81889cf8"
+      ],
+      [
+        "RFC5491-E1888",
+        "e5db476e984c2c7cfbdd507c"
+      ]
+    ],
+    "texts": 43
+  },
+  {
+    "bounds_pp": [
+      -6.41025641,
+      14.1025641
+    ],
+    "editor": "Qwen",
+    "events": 13,
+    "grades": "timed",
+    "k_bounds_pp": {
+      "1": [
+        -14.1025641,
+        21.79487179
+      ],
+      "2": [
+        -21.79487179,
+        29.48717949
+      ],
+      "3": [
+        -29.48717949,
+        37.17948718
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "RFC3977-E1524",
+            "b42cd091bc882eaf7f1e7e15"
+          ],
+          [
+            "RFC3981-E199",
+            "5bd77f4c7cc290383fa23371"
+          ],
+          [
+            "RFC5651-E3843",
+            "3a4213779f043e4fbc6d7e50"
+          ]
+        ],
+        [
+          [
+            "RFC3530-E2613",
+            "c7a3935012d67c79cf3ee26c"
+          ],
+          [
+            "RFC3977-E1524",
+            "7fa6833cf1b68b81c49a78d4"
+          ],
+          [
+            "RFC3981-E199",
+            "dd33749312a58e016b509543"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "rfc47",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 38,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 43
+  },
+  {
+    "bounds_pp": [
+      -16.66666667,
+      25.0
+    ],
+    "editor": "GLM",
+    "events": 6,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -33.33333333,
+        41.66666667
+      ],
+      "2": [
+        -41.66666667,
+        50.0
+      ],
+      "3": [
+        -50.0,
+        58.33333333
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "SK-VOTE-WEIGHTS",
+            "89d98487e911c3"
+          ]
+        ],
+        [
+          [
+            "SK-VOTE-WEIGHTS",
+            "5336222fb98935"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "SK-VOTE-WEIGHTS",
+            "89d98487e911c3"
+          ],
+          [
+            "MPL-PROJECTION",
+            "98f3f0e6b5e9e1"
+          ]
+        ],
+        [
+          [
+            "SK-VOTE-WEIGHTS",
+            "5336222fb98935"
+          ],
+          [
+            "MPL-CALLBACK",
+            "60534db1acdf8f"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "SK-VOTE-WEIGHTS",
+            "89d98487e911c3"
+          ],
+          [
+            "MPL-PROJECTION",
+            "98f3f0e6b5e9e1"
+          ],
+          [
+            "MPL-PROJECTION",
+            "d960cd55dcc9e9"
+          ]
+        ],
+        [
+          [
+            "SK-VOTE-WEIGHTS",
+            "5336222fb98935"
+          ],
+          [
+            "MPL-CALLBACK",
+            "60534db1acdf8f"
+          ],
+          [
+            "MPL-PROJECTION",
+            "8511c314273f33"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 0,
+    "min_reopen": 0,
+    "panel": "six_source",
+    "remove_witness": [],
+    "reopen_witness": [],
+    "settled": 17,
+    "sign": 0,
+    "single_remove": [],
+    "single_reopen": [],
+    "texts": 22
+  },
+  {
+    "bounds_pp": [
+      8.33333333,
+      8.33333333
+    ],
+    "editor": "Qwen",
+    "events": 6,
+    "grades": "reference",
+    "k_bounds_pp": {
+      "1": [
+        -8.33333333,
+        25.0
+      ],
+      "2": [
+        -25.0,
+        41.66666667
+      ],
+      "3": [
+        -33.33333333,
+        50.0
+      ]
+    },
+    "k_witness": {
+      "1": [
+        [
+          [
+            "MPL-PROJECTION",
+            "96bae988d7709f"
+          ]
+        ],
+        [
+          [
+            "MPL-PROJECTION",
+            "8cf208a044b9f8"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          [
+            "MPL-PROJECTION",
+            "96bae988d7709f"
+          ],
+          [
+            "SP-VORONOI-POINTS",
+            "53c7b585385dd9"
+          ]
+        ],
+        [
+          [
+            "MPL-PROJECTION",
+            "8cf208a044b9f8"
+          ],
+          [
+            "SP-VORONOI-POINTS",
+            "98ac83a0c31ce2"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          [
+            "MPL-PROJECTION",
+            "96bae988d7709f"
+          ],
+          [
+            "SP-VORONOI-POINTS",
+            "53c7b585385dd9"
+          ],
+          [
+            "MPL-CALLBACK",
+            "605b6c14bb5063"
+          ]
+        ],
+        [
+          [
+            "MPL-PROJECTION",
+            "8cf208a044b9f8"
+          ],
+          [
+            "SP-VORONOI-POINTS",
+            "98ac83a0c31ce2"
+          ],
+          [
+            "MPL-CALLBACK",
+            "79f4784b6d55e2"
+          ]
+        ]
+      ]
+    },
+    "min_remove": 1,
+    "min_reopen": 1,
+    "panel": "six_source",
+    "remove_witness": [
+      "PY-SITE-USER"
+    ],
+    "reopen_witness": [
+      [
+        "MPL-PROJECTION",
+        "96bae988d7709f"
+      ]
+    ],
+    "settled": 20,
+    "sign": 1,
+    "single_remove": [
+      "PY-SITE-USER"
+    ],
+    "single_reopen": [
+      [
+        "MPL-PROJECTION",
+        "96bae988d7709f"
+      ],
+      [
+        "SP-VORONOI-POINTS",
+        "53c7b585385dd9"
+      ],
+      [
+        "MPL-CALLBACK",
+        "605b6c14bb5063"
+      ],
+      [
+        "MPL-CALLBACK",
+        "93f9ee686d0f5a"
+      ],
+      [
+        "PY-SITE-USER",
+        "40606b2d16acff"
+      ],
+      [
+        "PY-SITE-USER",
+        "5bbf047f170c49"
+      ],
+      [
+        "PY-SITE-USER",
+        "7ec53ad39a10cb"
+      ],
+      [
+        "PY-SSL-DEFAULTS",
+        "439e2cf14b330a"
+      ],
+      [
+        "PY-SSL-DEFAULTS",
+        "844443b1302dce"
+      ],
+      [
+        "SK-VOTE-WEIGHTS",
+        "256ef7a4b5c6c6"
+      ],
+      [
+        "SK-VOTE-WEIGHTS",
+        "d84580a6192b25"
+      ]
+    ],
+    "texts": 20
+  }
+]

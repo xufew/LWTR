@@ -1,4 +1,4 @@
-"""Offline verification and replay of the three LWTR supplements."""
+"""Offline verification and replay of the five LWTR supplements."""
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -11,6 +11,15 @@ ROOT = Path(__file__).resolve().parent
 PY = [sys.executable, "-I", "-S", "-B"]
 
 
+MANIFEST_SHA256 = {
+    "benchmark": "686c3392020537f3adfbdf4701e6eb3b9ba2aa5758a0656ee99a2d60df2fb1bd",
+    "prospective": "1a3923b36a332d12644f9cb30fac0dba6fa127a08d9a0f02bce1a2c1cb2f5b6b",
+    "census": "cf4bce0cabe0b74817714406cfb5b94a6cf56d52ce51342049991d745fc7a46c",
+    "population": "7aaa793187470631c62a28f229fb26f8ccaf66ef3d1409d17670434b9c461894",
+    "facts": "9f0b1d3179547b1738a498a0209e5230f66ba91ba05c5ae57d1fba6d3126e3ef"
+}
+
+
 def check(ok, message):
     if not ok:
         raise ValueError(message)
@@ -18,7 +27,9 @@ def check(ok, message):
 
 def verify(folder, archive, checksum):
     path = ROOT / folder
-    manifest = json.loads((path / "MANIFEST.json").read_bytes())
+    raw = (path / "MANIFEST.json").read_bytes()
+    check(sha256(raw).hexdigest() == MANIFEST_SHA256[folder], f"Changed manifest {folder}")
+    manifest = json.loads(raw)
     for name, expected in manifest.items():
         member = (path / name).resolve()
         check(member.is_relative_to(path), "Unexpected member path")
@@ -37,9 +48,14 @@ def verify(folder, archive, checksum):
 
 def main():
     check(sys.version_info >= (3, 10), "Python 3.10 or newer is required")
+    check(sys.argv[1:] in ([], ["--probes"]), "Usage: reproduce.py [--probes]")
+    check(sha256((ROOT / "SHA256SUMS").read_bytes()).hexdigest() == "a08386db854a225aeb5b9d06f8f9a904a564a21547f4cb5b1425f0289bfa4472",
+          "Changed release checksums")
     sums = {path: h for h, path in (line.split() for line in (ROOT / "SHA256SUMS").read_text().splitlines())}
     for folder, name in (("benchmark", "LWTR-benchmark-v1.zip"), ("prospective", "LWTR-prospective-audit-v1.zip"),
-                         ("census", "LWTR-rfc-census-v1.zip")):
+                         ("census", "LWTR-rfc-census-v1.zip"),
+                         ("population", "LWTR-rfc-population-v1.zip"),
+                         ("facts", "LWTR-executable-facts-v1.zip")):
         archive = "packages/" + name
         verify(folder, archive, sums[archive])
     subprocess.run(PY + ["benchmark.py", "reproduce"], cwd=ROOT / "benchmark", check=True)
@@ -62,7 +78,13 @@ def main():
                           f"{editor}/{method}/{key} bounds differ")
     for cmd in ("replay.py", "tests.py"):
         subprocess.run(PY + [cmd], cwd=ROOT / "census", check=True)
-    print("All three offline replays and the shared scoring checks passed.")
+    for cmd in ('population.py', 'robustness.py', 'sensitivity.py', 'stress.py', 'test_robustness.py', 'tests.py'):
+        flags = ["--execute"] if cmd == "analyze.py" and "--probes" in sys.argv else []
+        subprocess.run(PY + [cmd] + flags, cwd=ROOT / "population", check=True)
+    for cmd in ('analyze.py', 'links.py', 'tests.py'):
+        flags = ["--execute"] if cmd == "analyze.py" and "--probes" in sys.argv else []
+        subprocess.run(PY + [cmd] + flags, cwd=ROOT / "facts", check=True)
+    print("All five offline replays and the shared scoring checks passed.")
 
 
 if __name__ == "__main__":

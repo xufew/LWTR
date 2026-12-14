@@ -1,0 +1,7 @@
+editor,stage,LOCAL_pass,LOCAL_fail,LOCAL_unknown,DOCUMENT_pass,DOCUMENT_fail,DOCUMENT_unknown,fixed,lower_extra,upper_extra,lower,upper,denominator
+Qwen,site,119,20,38,109,10,58,-10,-35,55,-45,45,177
+Qwen,archived,136,24,17,128,12,37,-8,-16,36,-24,28,177
+Qwen,grade,147,27,3,153,16,8,6,-2,7,4,13,177
+GLM,site,139,0,38,125,0,52,-14,-34,48,-48,34,177
+GLM,archived,163,1,13,149,1,27,-14,-11,25,-25,11,177
+GLM,grade,171,2,4,167,5,5,-4,-2,3,-6,-1,177
